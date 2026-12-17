@@ -81,7 +81,7 @@ I'm a **Mid-level Software Engineer at Sahmee Trading** in Tripoli. I work on **
 
 <img src="assets/s-story.svg" width="100%" alt="How I got here" />
 
-I taught myself to code at 19 with online courses, YouTube and friends. Then I got a Coursera scholarship (Meta, IBM and Google certificates) and gave the speech at the graduation. After that came the Codi bootcamp, where I presented my final project CoSpace at the Codi Talent Expo, and then my first developer job. In 2025 I did a 20-week machine learning program at ZAKA, and I'm finishing a technical license in Management Information Systems. I'm also part of SE² (Software Engineering Excellence).
+I taught myself to code at 19 with online courses, YouTube and friends. Then I got a Coursera scholarship (Meta, IBM and Google certificates) and gave the speech at the graduation. After that came the Codi bootcamp, where I presented my final project CoSpace at the Codi Talent Expo, and then my first developer job. In 2025 I did a 20-week machine learning program at ZAKA, and I finished a technical license in Management Information Systems. I'm also part of SE² (Software Engineering Excellence).
 
 I usually design in Figma before I write the code. I have ADHD, so my setup is headset on, coffee in, world off. I'm also a recovering perfectionist, trying to ship things before they're perfect.
 

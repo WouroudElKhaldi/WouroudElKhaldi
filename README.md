@@ -2,6 +2,7 @@
   <img src="assets/header.svg" width="100%" alt="Wouroud El Khaldi, full stack software engineer building fintech in Tripoli, Lebanon" />
 
   <a href="https://www.linkedin.com/in/wouroud-el-khaldi-83016820b/"><img src="https://img.shields.io/badge/LinkedIn-17181C?style=for-the-badge&logo=linkedin&logoColor=B79BF5" alt="LinkedIn" /></a>
+  <a href="https://wouroud-el-khaldi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-17181C?style=for-the-badge&logo=googlechrome&logoColor=6FD6B4" alt="Portfolio" /></a>
   <a href="mailto:wouroudelkhaldi@gmail.com"><img src="https://img.shields.io/badge/Email-17181C?style=for-the-badge&logo=gmail&logoColor=F6CF65" alt="Email" /></a>
   <!-- <a href="https://www.instagram.com/its.wouroud.dev/"><img src="https://img.shields.io/badge/@its.wouroud.dev-17181C?style=for-the-badge&logo=instagram&logoColor=FF7E6B" alt="Instagram" /></a>-->
   <!-- <a href="https://www.tiktok.com/@its.wouroud.dev"><img src="https://img.shields.io/badge/TikTok-17181C?style=for-the-badge&logo=tiktok&logoColor=6FD6B4" alt="TikTok" /></a>-->

@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header.svg" width="100%" alt="Wouroud El Khaldi, full stack software engineer building fintech in Tripoli, Lebanon" />
+  <img src="assets/header.svg" width="100%" alt="Wouroud El Khaldi, Mid-level software engineer building fintech in Tripoli, Lebanon" />
 
   <a href="https://www.linkedin.com/in/wouroud-el-khaldi-83016820b/"><img src="https://img.shields.io/badge/LinkedIn-17181C?style=for-the-badge&logo=linkedin&logoColor=B79BF5" alt="LinkedIn" /></a>
   <a href="https://wouroud-el-khaldi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-17181C?style=for-the-badge&logo=googlechrome&logoColor=6FD6B4" alt="Portfolio" /></a>
@@ -38,7 +38,7 @@ I'm a **Mid-level Software Engineer at Sahmee Trading** in Tripoli. I work on **
 
 <img src="assets/s-projects.svg" width="100%" alt="Things I built" />
 
-🏆 **Mabeet** won **2nd place in the SE² Next Challenge**. My teammates and I built it in three weeks and presented it live at Demo Day.
+🏆 **Mabeet** won **2nd place in the SE² Next Challenge**. My teammates and I built it in three weeks and presented it live at Demo Day. Try it at [mabeet-lb.com](https://mabeet-lb.com).
 
 <table>
   <tr>
@@ -63,7 +63,7 @@ I'm a **Mid-level Software Engineer at Sahmee Trading** in Tripoli. I work on **
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/WouroudElKhaldi/policechief-bot"><img src="assets/p-bot.svg" width="100%" alt="Police Chief bot: an Android game agent with spending limits" /></a></td>
-    <td width="50%" valign="middle" align="center"><sub>Back in 2024: <a href="https://github.com/WouroudElKhaldi/co-space-front">CoSpace</a>, my bootcamp final project</sub></td>
+    <td width="50%" valign="middle" align="center"><sub><a href="https://github.com/WouroudElKhaldi/var_platform"><b>VAR Platform</b></a>: a fact-checking newsroom, with a public site, an editorial dashboard and an API<br /><br />Back in 2024: <a href="https://github.com/WouroudElKhaldi/co-space-front">CoSpace</a>, my bootcamp final project</sub></td>
   </tr>
 </table>
 
